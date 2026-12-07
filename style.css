@@ -361,7 +361,7 @@ footer img {
         color: white;
     }
 /*MOBILEPAGE*/
-/*@media (max-width: 768px) {
+@media (max-width: 768px) {
     body {
         overflow-x: hidden;
     }
@@ -390,7 +390,7 @@ footer img {
     }
     .main-content {
         width: 100%;
-        box-sizing: boreder-box; */
+        box-sizing: boreder-box; 
     }
     .main-context h1 {
         font-size: 36px;
