@@ -361,7 +361,7 @@ footer img {
         color: white;
     }
 /*MOBILEPAGE*/
-@media (max-width: 768px) {
+/*@media (max-width: 768px) {
     body {
         overflow-x: hidden;
     }
