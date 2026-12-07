@@ -365,11 +365,11 @@ footer img {
     body {
         overflow-x: hidden;
     }
-    header {
+   /* header {
         flex-direction: column;
         padding: 20px;
         gap: 20px;
-    }
+    } */
     .logo img {
         width: 120px;
     }
